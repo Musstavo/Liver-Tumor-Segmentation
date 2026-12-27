@@ -12,7 +12,7 @@
 
 ---
 
-## 🎯 Project Purpose: Bridging the "Hardware Gap"
+## Project Purpose: Bridging the "Hardware Gap"
 Manual segmentation of liver tumors is a slow, subjective process often relying on rough estimates. While state-of-the-art AI models exist, they typically require **data center GPUs with 24GB+ VRAM** to process high-resolution 3D medical volumes.
 
 **This project solves two critical problems:**
@@ -21,12 +21,12 @@ Manual segmentation of liver tumors is a slow, subjective process often relying 
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 ![System Architecture](assets/architecture.png)
 
 ---
 
-## 🧠 The Brain: 3D ResUNet & MONAI
+## The Brain: 3D ResUNet & MONAI
 I chose a **3D ResUNet** architecture over standard 2D models because medical diagnosis requires **volumetric context**. A tumor's shape is defined by the slices above and below it, not just the current pixel.
 
 
@@ -38,7 +38,7 @@ I leveraged the **Medical Open Network for AI (MONAI)** to handle professional-g
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology | Role in Architecture |
 | :--- | :--- | :--- |
@@ -50,7 +50,7 @@ I leveraged the **Medical Open Network for AI (MONAI)** to handle professional-g
 
 ---
 
-## 🧪 Engineering Challenges & Solutions
+## Engineering Challenges & Solutions
 Building this as a student meant solving "real world" data problems that don't exist in clean datasets.
 
 ### 1. The "Pancake" Effect (Anisotropy)
@@ -67,7 +67,7 @@ Building this as a student meant solving "real world" data problems that don't e
 
 ---
 
-## 📊 Results
+## Results
 The pipeline was evaluated on diverse validation sets.
 
 * **Mean Dice Score (Liver):** **0.88**
@@ -76,7 +76,7 @@ The pipeline was evaluated on diverse validation sets.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone & Setup
 
@@ -117,7 +117,7 @@ Go to http://localhost:8501, upload a .nii file, and click "Run Analysis".
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 ```text
 .
 ├── models/
